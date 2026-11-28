@@ -1,5 +1,5 @@
 // 로컬 테스트 시 http://127.0.0.1:8000 사용, Vercel 배포 후 Render URL로 변경
-const API_BASE_URL = window.API_BASE_URL || "http://127.0.0.1:8000";
+const API_BASE_URL = window.API_BASE_URL || "https://samsung-ai-assistant.onrender.com";
 
 let currentConversationId = null;
 
